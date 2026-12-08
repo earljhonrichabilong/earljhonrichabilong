@@ -33,3 +33,6 @@ src="https://img.shields.io/github/followers/earljhonrichabilong?logo=github&sty
 
 // Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
 const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
+
+// Requirement 3: Arrow function 2
+const printObj = (obj) => console.log(obj);
