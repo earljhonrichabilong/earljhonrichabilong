@@ -31,3 +31,5 @@ BS Information Technology Student
 <a href="https://www.github.com/earljhonrichabilong" target="_blank" rel="noreferrer"><img  
 src="https://img.shields.io/github/followers/earljhonrichabilong?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" /></a>
 
+// Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
+const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
