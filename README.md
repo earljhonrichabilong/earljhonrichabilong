@@ -38,3 +38,11 @@ class BankAccount {
   constructor(initialBalance) {
     this.#balance = initialBalance;
   }
+
+    // Requirement 3: Method 1
+  deposit(amount) {
+    // Requirement 4: Conditional
+    if (amount > 0) {
+      this.#balance += amount;
+    }
+  }
