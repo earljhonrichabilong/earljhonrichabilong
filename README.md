@@ -46,3 +46,6 @@ console.log(passingScores);
 
 const user1 = { id: 1, profile: { name: "Alice", address: { city: "Calbayog" } } };
 const user2 = { id: 2, profile: null };
+
+const { profile: p1 } = user1;
+const { profile: p2 } = user2;
