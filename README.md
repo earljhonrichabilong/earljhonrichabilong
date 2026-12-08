@@ -30,3 +30,16 @@ BS Information Technology Student
 
 <a href="https://www.github.com/earljhonrichabilong" target="_blank" rel="noreferrer"><img  
 src="https://img.shields.io/github/followers/earljhonrichabilong?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" /></a>
+let scores = [45, 88, 92];
+let passingScores = [];
+let idx = 0;
+
+for (let i = 0; i < scores.length; i++) {
+  if (scores[i] >= 75) {
+    passingScores.push(scores[i]);
+  } else if (scores[i] >= 50) {
+    idx++;
+  }
+}
+
+console.log(passingScores);
