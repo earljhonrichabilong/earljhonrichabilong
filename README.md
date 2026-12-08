@@ -51,3 +51,6 @@ class Shape {
   // Requirement 3: Polymorphism base method
   draw() { return "Drawing a shape."; }
 }
+
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Circle extends Shape {
