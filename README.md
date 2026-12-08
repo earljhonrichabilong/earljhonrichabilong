@@ -52,3 +52,10 @@ class BankAccount {
     return this.#balance;
   }
 }
+
+// Requirement 1: Class 2
+class SavingsAccount extends BankAccount {
+  addInterest() {
+    this.deposit(this.getBalance() * 0.05);
+  }
+}
