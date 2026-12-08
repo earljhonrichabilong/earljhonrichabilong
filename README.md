@@ -43,3 +43,6 @@ for (let i = 0; i < scores.length; i++) {
 }
 
 console.log(passingScores);
+
+const user1 = { id: 1, profile: { name: "Alice", address: { city: "Calbayog" } } };
+const user2 = { id: 2, profile: null };
