@@ -45,3 +45,9 @@ const extraInfo = { location: "Calbayog", status: "Active" };
 
 const fullUser = mergeObj(baseInfo, extraInfo);
 printObj(fullUser);
+
+// Requirement 1: Class 1
+class Shape {
+  // Requirement 3: Polymorphism base method
+  draw() { return "Drawing a shape."; }
+}
