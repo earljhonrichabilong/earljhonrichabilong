@@ -30,22 +30,11 @@ BS Information Technology Student
 
 <a href="https://www.github.com/earljhonrichabilong" target="_blank" rel="noreferrer"><img  
 src="https://img.shields.io/github/followers/earljhonrichabilong?logo=github&style=for-the-badge&color=0891b2&labelColor=000000" /></a>
-let scores = [45, 88, 92];
-let passingScores = [];
-let idx = 0;
 
-for (let i = 0; i < scores.length; i++) {
-  if (scores[i] >= 75) {
-    passingScores.push(scores[i]);
-  } else if (scores[i] >= 50) {
-    idx++;
+// Requirement 1: Class 1
+class BankAccount {
+  // Requirement 2: Encapsulation (private field)
+  #balance = 0;
+  constructor(initialBalance) {
+    this.#balance = initialBalance;
   }
-}
-
-console.log(passingScores);
-
-const user1 = { id: 1, profile: { name: "Alice", address: { city: "Calbayog" } } };
-const user2 = { id: 2, profile: null };
-
-const { profile: p1 } = user1;
-const { profile: p2 } = user2;
