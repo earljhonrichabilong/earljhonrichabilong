@@ -44,7 +44,8 @@ const baseInfo = { name: "Goy", role: "Jungler" };
 const extraInfo = { location: "Calbayog", status: "Active" };
 
 const fullUser = mergeObj(baseInfo, extraInfo);
-printObj(fullUser);
+printObj(fullUser);// Requirement 1: Class 3 & Requirement 2: Inheritance
+class Square extends Shape {
 
 // Requirement 1: Class 1
 class Shape {
@@ -54,3 +55,5 @@ class Shape {
 
 // Requirement 1: Class 2 & Requirement 2: Inheritance
 class Circle extends Shape {
+
+
